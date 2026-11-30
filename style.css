@@ -1,10 +1,23 @@
 
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
+@import url("https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@master/patched-fonts/JetBrainsMono/Regular/complete/JetBrainsMonoNerdFont-Regular.ttf");
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
+
+
+
 #logo {
-    width: 250px;
+    width: 240px;
     border-radius: 150px;
+    border: 2px solid green;
+    height: 300px;
 
   
+}
+#ass{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 70px;
 }
 
 #header{
@@ -12,31 +25,58 @@
       align-items: center;
     justify-content: center;
     flex-direction:column;
+    -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  width: 1000px;
+    border: 5px solid green;
+    border-radius: 30px;
+    padding-top: 20px;
+  
 }
 #title{
-    color: aqua;
-    font-family:'BBH Bogle';
+    color: rgb(212, 37, 37);
+    font-family: "Bitcount Single";
     font-size: 50px;
 
     
-
+/* this is body */
 }
 body{
-    background-color:#282828;
+    /* background-color:#282828; */
+    /* background-image: url("wal.png"); */
+
 }
 
 p{
-    color: #83A598;
+    color: white;
     font-size: 25px;
     text-align: center;
-    
+     text-shadow: 2px 2px red;
+     font-family: "JetBrains Mono", monospace;
 }
 #pig{
     color: burlywood;
     font-size: 25px;
 }
 
+/* this is for logo */
+
 #spider{
-    width: 500px;
+    width: 600px;
     font-size: 20px;
+}
+
+#ooo{
+    background-image: url("anime.jpg");
+    background-size: 100%;
+}
+.bhh{
+    background-color: aqua;
+    margin-bottom: 50px;
+    padding: 5px;
+    border-radius: 50px;
+
+}
+#link{
+    margin-bottom: 10px;
 }
