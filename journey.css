@@ -29,3 +29,25 @@
 
 
 }
+#cod{
+    margin-bottom: 10px;
+}
+#navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 500px;
+    margin-bottom: 50px;
+  
+}
+#cod{
+    color: black;
+}
+#hom{
+    color: gray;
+}
+
+i {
+    color: black;
+}
