@@ -89,3 +89,9 @@ p{
     width: 20px;
     color: black;
 }
+#journey-box{
+     border: 2px dotted red;
+     background-color: yellow;
+     padding: 2px;
+
+}
