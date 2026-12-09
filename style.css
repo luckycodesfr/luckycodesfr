@@ -90,8 +90,8 @@ p{
     color: black;
 }
 #journey-box{
-     border: 2px dotted red;
-     background-color: yellow;
+     border: 2px solid red;
+     background-color: #FFF3B0;
      padding: 2px;
 
 }
