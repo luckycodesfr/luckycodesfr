@@ -2,6 +2,25 @@
 @import url("https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@master/patched-fonts/JetBrainsMono/Regular/complete/JetBrainsMonoNerdFont-Regular.ttf");
 @import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
 
+
+#loader{
+height: 40px;
+width: 40px;
+border-radius: 50px;
+border-top-color: black;
+border-right-color: yellow;
+border-left-color: yellow;
+border: 50px solid black;
+animation: rotate 1s infinite;
+}
+@keyframes rotate{
+  100%{
+    rotate: 360deg;
+}
+
+
+
+
 #cen{
     text-align: left;
     display: flex;
