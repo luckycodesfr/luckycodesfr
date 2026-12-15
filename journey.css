@@ -12,7 +12,7 @@ black 0deg 60deg, yellow 60deg 120deg,
       black 120deg 180deg, yellow 180deg 240deg,
       black 240deg 300deg, yellow 300deg 360deg
     );
-}
+
   animation: rotate 1s infinite;
   
 }
