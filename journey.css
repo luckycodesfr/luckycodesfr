@@ -5,13 +5,14 @@
 #loader{
   height: 40px;
   width: 40px;
-  border-radius: 50px;
-  margin-top: 30px;
+  border-radius: 50%;
   margin: 20px auto;
-  border: 50px solid black;
-  border-bottom-color: black;
-  border-left-color: yellow;
-  border-right-color: yellow;
+  background: radial-gradient(circle, red 20%, transparent 21%), conic-gradient(
+black 0deg 60deg, yellow 60deg 120deg,
+      black 120deg 180deg, yellow 180deg 240deg,
+      black 240deg 300deg, yellow 300deg 360deg
+    );
+}
   animation: rotate 1s infinite;
   
 }
